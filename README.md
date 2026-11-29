@@ -168,10 +168,7 @@ Esc        退出游戏
 
 ## 技术文档
 
-- [项目概览 PDF](docs/00-project-overview.pdf)
-- [关卡内容生产流程 PDF](docs/01-level-content-pipeline.pdf)
-- [角色和敌人制作规范 PDF](docs/02-character-enemy-pipeline.pdf)
-- [完整技术说明报告 PDF](docs/03-technical-report.pdf)
+- [项目概览 PDF](项目技术报告.md)
 
 ## 当前边界与后续计划
 
