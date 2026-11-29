@@ -17,7 +17,7 @@
 - [主项目介绍](#主项目unity-生存建造与战斗技术原型)
 - [演示视频](#演示视频)
 - [Windows Demo](#demo-下载)
-- [技术说明 PDF](docs/03-technical-report.pdf)
+- [技术说明 PDF](#技术文档)
 
 ---
 
