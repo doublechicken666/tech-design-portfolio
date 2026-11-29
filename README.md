@@ -6,9 +6,7 @@
 > 目标岗位：技术策划 / 关卡技术策划 / 系统策划。
 
 **求职方向：** 技术策划
-**联系方式：** 18063098385 ｜ 3039507359@qq.com ｜ 大连市  ↩
-**演示视频：** [Bilibili / YouTube 链接]  ↩
-**Demo 下载：** [Git Releases 链接]
+**联系方式：** 18063098385 ｜ 3039507359@qq.com ｜ 大连市
 
 ---
 
@@ -141,12 +139,12 @@
 
 ## Demo 下载
 
-**下载地址：** [Git Releases](https://github.com/[用户名]/[仓库名]/releases/tag/v1.0.0)
+**下载地址：** [Git Releases](https://github.com/doublechicken666/tech-design-portfolio/releases/tag/v1.0.0)
 
 压缩包名称：
 
 ```text
-UnityPrototype_Windows_x64_v1.0.zip
+Demo-v1.0-win64.zip
 ```
 
 操作方式：
