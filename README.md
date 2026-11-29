@@ -165,8 +165,6 @@ Tab        建造模式
 R          旋转建筑
 ```
 
-详细说明：[DEMO_GUIDE.md](DEMO_GUIDE.md)
-
 ---
 
 ## 技术文档
