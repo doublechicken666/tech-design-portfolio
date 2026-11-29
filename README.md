@@ -116,7 +116,7 @@
 
 ## Demo与演示视频 下载
 
-**下载地址：** [Git Releases](https://github.com/doublechicken666/tech-design-portfolio/releases/tag/v1.0.0)
+**下载地址：** [Git Releases](https://github.com/doublechicken666/tech-design-portfolio/releases/tag/demo-video-v1.0.0)
 
 压缩包名称：
 
