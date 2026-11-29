@@ -1,10 +1,4 @@
 # 技术策划作品集
-
-> 使用说明：  
-> 这是 Git 仓库根目录的 `README.md` 模板。  
-> 将方括号内容替换为真实信息，完成后再删除本说明。  
-> 目标岗位：技术策划 / 关卡技术策划 / 系统策划。
-
 **求职方向：** 技术策划
 **联系方式：** 18063098385 ｜ 3039507359@qq.com ｜ 大连市
 
@@ -13,8 +7,7 @@
 ## 快速入口
 
 - [主项目介绍](#主项目unity-生存建造与战斗技术原型)
-- [演示视频](#演示视频)
-- [Windows Demo](#demo-下载)
+- [Windows Demo](#demo与演示视频-下载)
 - [技术说明](#技术文档)
 
 ---
@@ -121,23 +114,7 @@
 
 ---
 
-## 演示视频
-
-[![点击观看项目演示](screenshots/video-cover.png)](https://www.bilibili.com/video/BV_REPLACE_ME)
-
-建议视频包含：
-
-- 地图生成与布局切换
-- 矿物、怪物和宝箱生成
-- 建造与生产
-- 背包、合成和装备
-- Q/E 技能和法术轮盘
-- 怪物战斗
-- 边界问题处理说明
-
----
-
-## Demo 下载
+## Demo与演示视频 下载
 
 **下载地址：** [Git Releases](https://github.com/doublechicken666/tech-design-portfolio/releases/tag/v1.0.0)
 
